@@ -112,7 +112,7 @@ Facts can be edited or removed when the story changes intentionally.
 
 ---
 
-## 3. Continuity G
+## 3. Continuity 
 
 When a later draft conflicts with something previously established, **Continuity ** identifies the potential discrepancy.
 
