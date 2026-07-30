@@ -112,9 +112,9 @@ Facts can be edited or removed when the story changes intentionally.
 
 ---
 
-## 3. Continuity Guardian
+## 3. Continuity G
 
-When a later draft conflicts with something previously established, **Continuity Guardian** identifies the potential discrepancy.
+When a later draft conflicts with something previously established, **Continuity ** identifies the potential discrepancy.
 
 For example:
 
