@@ -21,9 +21,9 @@ When the screenplay changes, **Story Memory** preserves the established fictiona
 
 ## Live Demo
 
-**Live Application:** `https://creative-council-ai.vercel.app/`
+**Live Application:** https://creative-council-ai.vercel.app/
 
-**Demo Video:** `https://youtu.be/cbpM7cTZsWA?si=7SBzxfQloIbTeCcB`
+**Demo Video:** https://youtu.be/cbpM7cTZsWA?si=7SBzxfQloIbTeCcB
 
 
 The production application is deployed on Vercel and uses IBM watsonx.ai / Granite through a server-side API layer.
@@ -763,9 +763,9 @@ Name : Disha R
 
 Project Links
 
-Live Demo: `https://creative-council-ai.vercel.app/`
+Live Demo: https://creative-council-ai.vercel.app/
 
-YouTube Demo: `https://youtu.be/cbpM7cTZsWA?si=7SBzxfQloIbTeCcB`
+YouTube Demo: https://youtu.be/cbpM7cTZsWA?si=7SBzxfQloIbTeCcB
 
 
 ---
