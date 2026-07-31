@@ -1,5 +1,6 @@
-# Creative Council AI
 
+# Creative Council AI
+<img width="1920" height="600" alt="Untitled design (2)" src="https://github.com/user-attachments/assets/89be116b-8531-42d5-a72a-02835d2a81ee" />
 
 ### Your Virtual AI Production Meeting
 
